@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f2f5;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .chat-container {
+        width: 400px;
+        max-width: 90%;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        height: 80vh;
+      }
+      .chat-header {
+        background: #4caf50;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-size: 18px;
+      }
+      .chat-messages {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .message {
+        max-width: 80%;
+        padding: 10px 15px;
+        border-radius: 20px;
+        line-height: 1.4;
+      }
+      .user {
+        align-self: flex-end;
+        background: #4caf50;
+        color: white;
+      }
+      .bot {
+        align-self: flex-start;
+        background: #e0e0e0;
+        color: black;
+      }
+      .chat-input {
+        display: flex;
+        border-top: 1px solid #ddd;
+      }
+      #user-input {
+        flex: 1;
+        padding: 15px;
+        border: none;
+        font-size: 16px;
+      }
+      #send-btn {
+        padding: 0 20px;
+        background: #4caf50;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      #send-btn:hover {
+        background: #45a049;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="chat-container">
+      <div class="chat-header">🤖 Chatbot Kantin Kampus</div>
+      <div class="chat-messages" id="messages">
+        <div class="message bot">
+          Halo! Selamat datang di Kantin Kampus. Mau pesan apa hari ini? 😊<br />
+          Ketik "menu" untuk lihat daftar makanan.
+        </div>
+      </div>
+      <div class="chat-input">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Ketik pesan..."
+          autocomplete="off"
+        />
+        <button id="send-btn">Kirim</button>
+      </div>
+    </div>
+
+    <script src="js/chatbot.js"></script>
+    <script src="js/main.js"></script>
+    <!-- Uncomment ini saat ingin pakai AI -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script> -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/universal-sentence-encoder"></script> -->
+    <!-- <script src="js/ai-chatbot.js"></script> -->
+  </body>
+</html>

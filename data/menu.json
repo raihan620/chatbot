@@ -1,0 +1,69 @@
+{
+  "tokos": [
+    {
+      "nama": "Warung Makan Pak Joko",
+      "deskripsi": "Spesialis nasi, ayam geprek, penyet & gorengan",
+      "menu": [
+        { "nama": "Nasi Ayam Geprek", "harga": "Rp 15.000" },
+        { "nama": "Nasi Ayam Penyet", "harga": "Rp 18.000" },
+        { "nama": "Nasi Goreng Biasa", "harga": "Rp 13.000" },
+        { "nama": "Nasi Goreng Spesial (telur + ayam)", "harga": "Rp 18.000" },
+        { "nama": "Nasi Telur Dadar", "harga": "Rp 10.000" },
+        { "nama": "Ayam Geprek Sambal Matah", "harga": "Rp 17.000" },
+        { "nama": "Tempe Penyet", "harga": "Rp 12.000" },
+        { "nama": "Gorengan (pisang, tahu, tempe)", "harga": "Rp 2.000/pcs" },
+        { "nama": "Es Teh Manis", "harga": "Rp 5.000" },
+        { "nama": "Es Jeruk", "harga": "Rp 6.000" }
+      ]
+    },
+    {
+      "nama": "Mie Ayam & Bakso Bu Ratna",
+      "deskripsi": "Mie ayam legendaris + bakso sapi jumbo",
+      "menu": [
+        { "nama": "Mie Ayam Biasa", "harga": "Rp 12.000" },
+        { "nama": "Mie Ayam Bakso", "harga": "Rp 17.000" },
+        { "nama": "Mie Ayam Pangsit", "harga": "Rp 15.000" },
+        { "nama": "Bakso Urat (10 biji)", "harga": "Rp 15.000" },
+        { "nama": "Bakso Telur", "harga": "Rp 18.000" },
+        { "nama": "Bakso Beranak", "harga": "Rp 25.000" },
+        { "nama": "Mie Yamin Manis", "harga": "Rp 13.000" },
+        { "nama": "Kwetiau Goreng", "harga": "Rp 15.000" },
+        { "nama": "Teh Hangat", "harga": "Rp 4.000" },
+        { "nama": "Es Campur", "harga": "Rp 10.000" }
+      ]
+    },
+    {
+      "nama": "Gado-Gado & Soto Mak Yah",
+      "deskripsi": "Makanan sehat dan hangat, cocok buat sarapan",
+      "menu": [
+        { "nama": "Gado-Gado Komplit", "harga": "Rp 12.000" },
+        { "nama": "Gado-Gado Biasa", "harga": "Rp 10.000" },
+        { "nama": "Soto Ayam Kampung", "harga": "Rp 15.000" },
+        { "nama": "Soto Daging", "harga": "Rp 20.000" },
+        { "nama": "Lontong Sayur", "harga": "Rp 12.000" },
+        { "nama": "Ketoprak", "harga": "Rp 12.000" },
+        { "nama": "Pecel Sayur", "harga": "Rp 10.000" },
+        { "nama": "Bubur Ayam", "harga": "Rp 12.000" },
+        { "nama": "Kopi Hitam", "harga": "Rp 5.000" },
+        { "nama": "Susu Jahe", "harga": "Rp 7.000" }
+      ]
+    },
+    {
+      "nama": "Camilan & Minuman Mbak Siti",
+      "deskripsi": "Cemilan murah meriah + aneka minuman segar",
+      "menu": [
+        { "nama": "Batagor (5 biji)", "harga": "Rp 12.000" },
+        { "nama": "Cireng isi (10 biji)", "harga": "Rp 10.000" },
+        { "nama": "Martabak Mini (manis/coklat)", "harga": "Rp 10.000" },
+        { "nama": "Roti Bakar (coklat/keju)", "harga": "Rp 8.000" },
+        { "nama": "Pisang Goreng Crispy", "harga": "Rp 8.000" },
+        { "nama": "Es Cincau", "harga": "Rp 7.000" },
+        { "nama": "Es Teler", "harga": "Rp 12.000" },
+        { "nama": "Jus Mangga", "harga": "Rp 10.000" },
+        { "nama": "Jus Alpukat", "harga": "Rp 12.000" },
+        { "nama": "Aqua Gelas", "harga": "Rp 3.000" },
+        { "nama": "Aqua Botol", "harga": "Rp 6.000" }
+      ]
+    }
+  ]
+}
